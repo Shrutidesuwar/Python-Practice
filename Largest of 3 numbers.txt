@@ -1,0 +1,38 @@
+#3. Largest of 3 Numbers - simple straight forward
+
+a=int(input("enter the first number : "))
+b=int(input("enter the second number : "))
+c=int(input("enter the third number : "))
+
+if a==b==c:
+    print("All numbers are equal")
+elif a>=b and a>=c:
+    print("a is the largest number")
+elif b>=a and b>=c:
+    print("b is the greatest")
+else:
+    print('c is the greatest')
+
+
+#3. largest of 3 numbers - complicated version - better for understanding
+if a > b:
+    if a > c:
+        print("a is the greatest")
+    elif a == c:
+        print("a and c are equal and greatest")
+    else:
+        print("c is the greatest")
+elif a == b:
+    if a > c:
+        print("a and b are equal and greatest")
+    elif a == c:
+        print("All three numbers are equal")
+    else:
+        print("c is the greatest")
+else:
+    if b > c:
+        print("b is the greatest")
+    elif b == c:
+        print("b and c are equal and greatest")
+    else:
+        print("c is the greatest")
